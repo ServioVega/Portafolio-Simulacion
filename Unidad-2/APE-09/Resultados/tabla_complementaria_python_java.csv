@@ -1,0 +1,4 @@
+n,python_aceptados,python_rechazados,python_eficiencia,java_aceptados,java_rechazados,java_eficiencia,eficiencia_teorica
+1000,343,657,34.30,343,657,34.30,33.33
+5000,1691,3309,33.82,1691,3309,33.82,33.33
+10000,3330,6670,33.30,3330,6670,33.30,33.33
