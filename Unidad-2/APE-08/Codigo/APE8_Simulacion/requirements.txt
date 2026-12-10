@@ -1,0 +1,3 @@
+# APE-08: se usa matplotlib para las gráficas de los Algoritmos 1, 3 y 5.
+# El resto (LCG, Transformada Inversa, estadísticas y CSV) es biblioteca estándar.
+matplotlib>=3.7
